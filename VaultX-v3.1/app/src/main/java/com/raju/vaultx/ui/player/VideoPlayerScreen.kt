@@ -63,7 +63,7 @@ fun VideoPlayerScreen(
     initialIndex: Int,
     onIndexChanged: (Int) -> Unit = {},
     onPlaylistUpdated: (List<FileItem>) -> Unit = {},
-    onAllDeleted: () -> Unit = onBack,
+    onAllDeleted: () -> Unit = {},
     onDeleteVideo: (FileItem) -> Unit,
     onBack: () -> Unit
 ) {
